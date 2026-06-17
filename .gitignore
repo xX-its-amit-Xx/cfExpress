@@ -1,0 +1,158 @@
+# ============================================================
+# cfExpress .gitignore
+# ============================================================
+
+# ----------------------------------------------------------
+# Python
+# ----------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+MANIFEST
+.eggs/
+wheels/
+sdist/
+var/
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env
+.venv.bak/
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+nosetests.xml
+*.cover
+.hypothesis/
+
+# Type checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pytype/
+.pyre/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# ----------------------------------------------------------
+# Bioinformatics data files (never commit raw sequencing data)
+# ----------------------------------------------------------
+# Alignment files
+*.bam
+*.bai
+*.cram
+*.crai
+*.sam
+
+# Variant files
+*.vcf
+*.vcf.gz
+*.vcf.gz.tbi
+*.bcf
+*.bcf.csi
+*.gvcf
+*.gvcf.gz
+
+# Genome / annotation
+*.fa
+*.fasta
+*.fa.fai
+*.fasta.fai
+*.fa.gz
+*.fasta.gz
+*.fa.gz.fai
+*.dict
+*.gtf
+*.gff
+*.gff3
+*.bed
+*.bed.gz
+*.bigwig
+*.bw
+*.bigbed
+*.bb
+
+# FastQ
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+
+# ----------------------------------------------------------
+# Project-specific raw data and output directories
+# ----------------------------------------------------------
+/data/
+/results/
+/cache/
+/tmp/
+*.cfexpress_cache/
+
+# Model artefacts (use DVC or similar to version these)
+*.pkl
+*.joblib
+*.lgb
+*.pt
+*.pth
+*.onnx
+
+# ----------------------------------------------------------
+# IDEs & editors
+# ----------------------------------------------------------
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-workspace
+
+# ----------------------------------------------------------
+# Operating system
+# ----------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ----------------------------------------------------------
+# Snakemake
+# ----------------------------------------------------------
+.snakemake/
+snakemake_logs/
+
+# ----------------------------------------------------------
+# Misc
+# ----------------------------------------------------------
+*.log
+*.tmp
+*.bak
+*.orig
+*.rej
+secrets.yaml
+secrets.json
+.secrets/

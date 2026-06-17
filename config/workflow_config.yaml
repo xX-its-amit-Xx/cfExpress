@@ -1,0 +1,11 @@
+genome: hg38
+tissue: "Whole Blood"
+gtex_version: "v8"
+tpm_threshold: 1.0
+window_size: 1000
+n_jobs: 4
+run_shap: true
+
+samples:
+  sample1:
+    bam: data/bams/sample1.bam
